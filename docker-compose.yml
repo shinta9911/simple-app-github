@@ -1,0 +1,5 @@
+services:
+  webserver:
+    image: ghcr.io/shinta9911/nginx-shinta5
+    ports:
+      - "8080:80"
